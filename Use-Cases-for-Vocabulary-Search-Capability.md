@@ -1,5 +1,3 @@
-## IOOS Catalog Vocabulary Search Capability
-
 ### Use Cases for Implementation of Vocabulary Search Concepts into the IOOS Catalog [[#72](https://github.com/ioos/catalog/issues/72)]
 
 The IOOS Catalog (http://catalog.ioos.us) is the primary client of the IOOS Service Registry.  The Registry harvests metadata from several types of registered services.  The translations supported are for THREDDS, ERDAPP, SOS and WAF services into ISO-compliant metadata records stored in an ESRI Geoportal Catalog maintained by the National Geophysical Data Center (NGDC), called the NGDC Geoportal.  The interface between the IOOS Registry and the IOOS Catalog is the CSW API interface provided by the NGDC Geoportal.
