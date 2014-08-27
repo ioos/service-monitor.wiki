@@ -28,14 +28,14 @@ Other short term goals include ensure that both federal partners and regional as
 
 Of great importance after addressing the short term goals is replacement of the previous catalog on the IOOS web site (http://www.ioos.noaa.gov/catalog/welcome.html) with an accurate and automatically updated depiction of IOOS-related datasets and services and a clear entry-point into the main catalog.ioos.us site.
 
-Other medium term goals included in the 3.x release focus on enhancing the usability of the IOOS Catalog Dashboard (current Catalog homepage) and the IOOS Catalog Map.  The largest enhancement will include visualization of data either directly in the Asset Map or in an associated map developed specifically for data visualization.  The amount of data made available for visualization in the 3.x release will be limited and further developed in the 4.0 release.  
+Other medium term goals included in the 3.x release focus on enhancing the usability of the IOOS Catalog Dashboard (current Catalog homepage) and the IOOS Catalog Map.  The largest enhancement will include visualization of data either directly in the Catalog Map or in an associated map developed specifically for data visualization.  The amount of data made available for visualization in the 3.x release will be limited and further developed in the 4.0 release.  
 
-Additional enhancements will include improved search and data filtering, additional system monitoring (e.g. alert emails when platforms are added or removed, or when services are detected to be down for an extended (time TBD) duration), improved display of dataset metadata, and workflow improvements for using the asset map (e.g. data query, grouping of points, visualization of global footprints, z-order of datasets). 
+Additional enhancements will include improved search and data filtering, additional system monitoring (e.g. alert emails when platforms are added or removed, or when services are detected to be down for an extended (time TBD) duration), improved display of dataset metadata, and workflow improvements for using the Catalog map (e.g. data query, grouping of points, visualization of global footprints, z-order of datasets). 
 
 # V4.x: Long Term Goals
 Long-term goals, included in the 4.0 release, include a fully conceptualized version of ‘IOOS by the Numbers’ updated automatically where possible, an API providing access to catalog data, and the addition of more robust data visualization.  
 
-A number of long-term goals have also been set for FY15.  The issues tackled in FY15 may include the following items, which will be further prioritized as Catalog development in FY14 progresses:
+A number of additional long-term goals have also been set for FY15.  The issues tackled in FY15 may include the following items, which will be further prioritized as Catalog development in FY14 progresses:
 
 * Data discovery via the catalog including integration with the OGCSearch tool, faceted search based on IOOS controlled vocabularies, free text search with a google like interface and based on elastic search or some other back end indexing scheme.  
 * Operational implementation of the compliance checker and provision of automated feedback back to data providers.  
