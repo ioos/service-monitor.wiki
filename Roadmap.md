@@ -28,7 +28,7 @@ Other short term goals include ensure that both federal partners and regional as
 
 Of great importance after addressing the short term goals is replacement of the previous catalog on the IOOS web site (http://www.ioos.noaa.gov/catalog/welcome.html) with an accurate and automatically updated depiction of IOOS-related datasets and services and a clear entry-point into the main catalog.ioos.us site.
 
-Other medium term goals included in the 3.x release focus on enhancing the usability of the IOOS Dashboard (current Catalog homepage) and the IOOS Asset Map (current Catalog Map).  The largest enhancement will include visualization of data either directly in the Asset Map or in an associated map developed specifically for data visualization.  The amount of data made available for visualization in the 3.x release will be limited and further developed in the 4.0 release.  
+Other medium term goals included in the 3.x release focus on enhancing the usability of the IOOS Catalog Dashboard (current Catalog homepage) and the IOOS Catalog Map.  The largest enhancement will include visualization of data either directly in the Asset Map or in an associated map developed specifically for data visualization.  The amount of data made available for visualization in the 3.x release will be limited and further developed in the 4.0 release.  
 
 Additional enhancements will include improved search and data filtering, additional system monitoring (e.g. alert emails when platforms are added or removed, or when services are detected to be down for an extended (time TBD) duration), improved display of dataset metadata, and workflow improvements for using the asset map (e.g. data query, grouping of points, visualization of global footprints, z-order of datasets). 
 
