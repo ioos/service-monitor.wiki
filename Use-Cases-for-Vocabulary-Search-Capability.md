@@ -19,31 +19,26 @@ These initial constraints limit the sprawl and complexity of too many domains or
 
 ### Use Cases
 
-1. Users need help to find the data that is in the catalog and labeled with a certain identifier in metadata, like temperature or pressure or `sea_surface_temperature` or `water_temperature` or `sea_water_temperature`, but don't know exactly how to spell parameter name such as `clostridium_perfringens`. 
+1. Users need help to find the data that is in the catalog and labeled with a certain identifier in metadata, like temperature or pressure or `sea_surface_temperature` or `water_temperature` or `sea_water_temperature`, but don't know exactly how to spell parameter name such as `clostridium_perfringens`.  
+  * Actor: domain-expert user
+  * Actions:   
+    a. Type free-text (auto-complete list)  
+    b. Type free-text (list of narrowed entries of similar or related terms)  
+    c. Select (hierarchical) vocabulary set as a tree
 
-* Actor: domain-expert user
-* Actions:
-* 	a. Type free-text (auto-complete list)
-* 	b. Type free-text (list of narrowed entries of similar or related terms)
-* 	c. Select (hierarchical) vocabulary set as a tree
+2. User needs help to find data about a general topic like "storm water runoff" or "offshore wind energy" but may not know what parameters are measured or modeled or may not know what exists and want to start by taking a shot-in-the-dark or best-guess.  
+  * Actor: general user
+  * Actions:  
+    a. Type Free-text topic (auto-complete list)  
+    b. Select (hierarchical) vocabulary set as a tree 
 
-
-1. User needs help to find data about a general topic like "storm water runoff" or "offshore wind energy" but may not know what parameters are measured or modeled or may not know what exists and want to start by taking a shot-in-the-dark or best-guess. 
-
-* Actor: general user
-* Actions: 
-* 	a. Type Free-text topic (auto-complete list)
-* 	b. Select (hierarchical) vocabulary set as a tree 
-
-
-1. Also those providing data need to know what labels they can use to accurately describe the data.  The labels are usually found in a vocabulary list with definition provided in some standard ontology or controlled vocabulary, like CF standard_name. But like the catalog user, the data provider may not know what exact label should be. 
-
-* Actor: Data Author or Regional Data Manager
-* Actions:
-* 	a. Create metadata record variable field 
-* 	b. Find standard_name (list to choose from)
-* 	c. Verify standard_name (context)
-* 	d. Assign standard_name (uri identifier)
+3. Also those providing data need to know what labels they can use to accurately describe the data.  The labels are usually found in a vocabulary list with definition provided in some standard ontology or controlled vocabulary, like CF standard_name. But like the catalog user, the data provider may not know what exact label should be.  
+  * Actor: Data Author or Regional Data Manager
+  * Actions:  
+    a. Create metadata record variable field  
+    b. Find standard_name (list to choose from)  
+    c. Verify standard_name (context)  
+    d. Assign standard_name (uri identifier)
 
 
 ### Existing ESRI Catalog Search Capability
