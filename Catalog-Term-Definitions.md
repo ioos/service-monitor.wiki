@@ -5,7 +5,10 @@ We need to clarify the function of the catalog for new users, especially the con
 Some thoughts on the terms to define:
 Beginning on a services page (e.g. http://catalog.ioos.us/services/52f9193d8c0db332e2926b3a)
 <dl>
-  <dt><strong>harvest</strong></dt>
+
+  <dt><strong>Index</strong></dt>
+  <dd>?????Luke?</dd>
+  <dt><strong>Harvest</strong></dt>
   <dd>?????Luke?</dd>
   <dt><strong>Harvest Status</strong></dt>
   <dd>  </dd>
