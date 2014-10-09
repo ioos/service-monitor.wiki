@@ -1,4 +1,3 @@
-
 ## Services
 
 A service represents a place where data is stored and can be retrieved. 
@@ -148,5 +147,5 @@ There are a variety of reasons for why we are unable to get information about a 
 
 An indicator used to identify the rate of availability for a particular
 service. This number is generally represented as a fraction: the number of
-successes over the number of failures.
+successes over the number of attempts.
 
