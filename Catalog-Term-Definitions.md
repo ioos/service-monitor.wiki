@@ -87,6 +87,9 @@ URL for that presentation.
 
 #### Source Metadata URL
 
+If there's a URL provided in the catalog for harvesting additional metadata we
+include it in the services page.
+
 #### Indexing a Service
 
 Once a day we crawl through the [NGDC Geoportal Catalog](http://www.ngdc.noaa.gov/geoportal/) 
