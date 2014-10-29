@@ -1,3 +1,13 @@
+What are the underlying metadata records available to catalog.ioos.us that can be searched for?
+
+* The underlying metadata records harvested by the Catalog are in the NGDC Geoportal populated from these production [WAFs](http://www.ngdc.noaa.gov/metadata/published/NOAA/IOOS/).  If you drill down you get to the [list of metadata files](http://www.ngdc.noaa.gov/metadata/published/NOAA/IOOS/SECOORA/iso/).  
+
+What is translated to ESRI metadata records from netCDF/THREDDS/ncML/SOS/?? Other format? 
+The Registry transforms the registered metadata records into ISO.  
+
+Example of an ISO Metadata record harvested from SECOORA's SOS service
+* [SECOORA ISO record](http://www.ngdc.noaa.gov/metadata/published/NOAA/IOOS/SECOORA/iso_u/xml/neptune.baruch.sc.edu_cgi-bin_ioos_sos.cgi.xml)
+
 I. High Level 
 
 Use cases (wouldn't it be nice if)
