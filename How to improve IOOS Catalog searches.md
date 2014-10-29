@@ -1,4 +1,4 @@
-Questions to consider to define the problem with improving search in the catalog.   
+**Questions to consider to define the problem with improving search in the catalog**
 
 What are the underlying metadata records available to catalog.ioos.us that can be searched for?
 
