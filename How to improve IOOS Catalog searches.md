@@ -7,7 +7,7 @@ What are the underlying metadata records available to catalog.ioos.us that can b
 What is translated to ESRI metadata records from netCDF/THREDDS/ncML/SOS/?? Other format? 
 Questions for consideration to help define the issues to enhancing the search capabilities of the catalog.   
 
-* **The Registry transforms the registered metadata records into ISO.  **
+**The Registry transforms the registered metadata records into ISO.  **
 
 Example of an ISO Metadata record harvested from SECOORA's SOS service
 * [SECOORA ISO record](http://www.ngdc.noaa.gov/metadata/published/NOAA/IOOS/SECOORA/iso_u/xml/neptune.baruch.sc.edu_cgi-bin_ioos_sos.cgi.xml)
