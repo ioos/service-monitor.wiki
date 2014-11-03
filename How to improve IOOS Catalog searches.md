@@ -1,4 +1,12 @@
-**Questions to consider to define the problem with improving search in the catalog**
+**Questions to consider to define the problem with improving vocabulary search in the catalog**
+
+# Introduction
+
+Currently there are several search mechanisms built into the US IOOS Catalog that take advantage of underlying metadata records of bounding boxes, service type (DAP, WCS, etc), or the dataset type (point, grid, timeseries, trajectory, etc).   For example, the US IOOS Catalog Map (http://catalog.ioos.us/map) allows the user to visually see all the bounding boxes of the available datasets and then select one to drill down and view some or all of its metadata to learn more about it.
+
+One step in building on this search capability would be able to provide a similar search capability for variable name.   For now, the user of US IOOS Catalog has to rely on the title and short description to provide enough context about what types of variables are in the dataset.   
+
+# Questions
 
 What are the underlying metadata records available to catalog.ioos.us that can be searched for?
 
