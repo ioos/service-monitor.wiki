@@ -1,4 +1,3 @@
-
 # Introduction
 
 Searching for datasets in a catalog are based on knowing the Who, What, When and Where-- the 4 W's.    Currently there are several search mechanisms built into the US IOOS Catalog that take advantage of underlying metadata records to find datasets based on which regional associations (Who) and geographic location bounding (Where).  For example, the [US IOOS Catalog Map](http://catalog.ioos.us/map) allows the user to visually see all the bounding boxes of the available datasets for the AOOS Region and then select one to drill down and view some or all of its metadata to learn more about it.  
@@ -31,7 +30,7 @@ Metadata fields from each of the service acceptable types (THREDDS, SOS, ERRDAP,
 ![Registration process](https://raw.github.com/ioos/registry/master/doc/images/IOOS%20Harvest%20Process.png) 
 **Figure 1.** IOOS service metadata registration steps
 
-### How variable names translated into keywords metadata field
+### Variable names are translated into keywords metadata field
 
 One example THREDDS (netCDF) --> ncISO
 
@@ -48,7 +47,9 @@ http://wiki.esipfed.org/index.php/Attribute_Convention_for_Data_Discovery_%28ACD
 
 (Need more technical detail here from _________? IOOS/ASA or RAs or NGDC?)
 
-# Key-word search on ISO metadata in registry by IOOS Catalog
+# Key-word search on ISO metadata by IOOS Catalog
+
+This section describes what the IOOS Catalog will "see" via using Geoportal Catalog Services REST API and CSW Service.  
 
 ### Geoportal keyword Search Example (REST API)
 
@@ -71,7 +72,7 @@ ISO-19115-2
 /gmd:keyword
 /gco:CharacterString
 
-VI. Concept and Topic Search Tools available
+# Concept and Topic Search Tools available
 
 1. Available ERSI search capabilities
 a. Lucene Search Text Queries
@@ -81,7 +82,8 @@ b. Enable one ontology
 a. Vocabularies on MMI-ORR
 b. SPARQL Endpoint
 
-VII.  How to provide semantic search capability in IOOS Catalog?
+# How to provide semantic search capability in IOOS Catalog?
+
 What’s the next step? More vocab mappings?  One ontology to rule them all?
 
  -------------------
