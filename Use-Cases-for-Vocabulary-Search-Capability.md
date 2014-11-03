@@ -2,7 +2,7 @@
 
 The IOOS Catalog (http://catalog.ioos.us) is the primary client of the IOOS Service Registry.  The Registry harvests metadata from several types of registered services.  The translations supported are for THREDDS, ERDAPP, SOS and WAF services into ISO-compliant metadata records stored in an ESRI Geoportal Catalog maintained by the National Geophysical Data Center (NGDC), called the NGDC Geoportal.  The interface between the IOOS Registry and the IOOS Catalog is the CSW API interface provided by the NGDC Geoportal.
 
-Data provided by the data services are labeled by the Data Author or a Regional Data Manager. They find and use CF Standard Names or other terms with resolvable URI such as the IOOS Parameter or other registered vocabulary that represent the underlying data.  Standard Names are indexed as keywords by the IOOS Registry (based on the ncISO translation), but no ordinary user will search by Standard Names.   
+Data provided by the services are labeled by the Data Author or a Regional Data Manager. They find and use CF Standard Names or other terms with resolvable URI such as the IOOS Parameter or other registered vocabulary that represent the underlying data.  Standard Names are indexed as keywords by the IOOS Registry (based on the ncISO translation), but no ordinary user will search by Standard Names.   
 
 The following use cases aim to show how refined searches on keywords or domain topics can be useful. The external ontologies can provide context for similar or related topics, keywords, or even specific data labels that the user can choose. This can significantly enhance a users effectiveness in navigating and finding metadata records harvested by the IOOS Catalog.  
 
