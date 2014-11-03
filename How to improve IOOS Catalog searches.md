@@ -40,7 +40,7 @@ One example THREDDS (netCDF) --> ncISO
 
 The [Attribute Convention for Data Discovery (ACDD)](http://wiki.esipfed.org/index.php/Attribute_Convention_for_Data_Discovery_%28ACDD%29) provide guidance on how netCDF metadata should be mapped to attributes in THREDDS.  Furthermore, they also provide guidance on how THREDDS attributes cross-walk to ISO-19115-2.  Below is the excerpt from the table that details how netCDF standard_names are mapped into THREDDS and consequently where they get placed in the ISO-translation.
 
-
+![ACDD Cross-walk of Variable Names](https://github.com/nccoos/ioos-vocabulary-search/blob/master/images/ACDD_standard_name_to_ISO.PNG)
 
 Variable names are added to the keyword ISO metadata field
 http://wiki.esipfed.org/index.php/Attribute_Convention_for_Data_Discovery_%28ACDD%29
