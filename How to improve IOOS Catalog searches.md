@@ -41,6 +41,13 @@ One example DapHarvester
 ### keywords field
 
 # Examples of what variables translated and exposed by IOOS Catalog
+Their are fields in the Catalog's current data model that should be added in the future.  Fields that should be added:   
+* Keywords
+* Standard_name
+* Units
+* Geospatial Awareness
+
+This is related to a move to a PostGIS relational database.  See [Migrate to Post GIS #178](https://github.com/ioos/catalog/issues/178).  
 
 How will these be searched if you don’t know what it is called or how it is spelled?
 
