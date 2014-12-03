@@ -10,19 +10,22 @@ These versions are not included here.  They are remnants of earlier development 
 Initial release of the new IOOS Catalog.  
 
 # V3.1: Address immediate goals and issues
-Following the release of the IOOS Catalog 3.0, several immediate goals, related to improving the user experience, the site workflow, and fixing bugs, were identified.  These goals have been addressed in the current release (v3.1, due 29 Aug)  Details can be found here: https://github.com/ioos/catalog/milestones/Version%203.1:%20Fix%20Bugs%20and%20Immediate%20User%20Experience/Workflow%20Issues
+Following the release of the IOOS Catalog 3.0, several immediate goals, related to improving the user experience, the site workflow, and fixing bugs, were identified.  These goals were addressed in the v3.1 release on 29 Aug  Details can be found here: https://github.com/ioos/catalog/milestones/Version%203.1:%20Fix%20Bugs%20and%20Immediate%20User%20Experience/Workflow%20Issues
 
 # V3.2: Short term goals
-Short term goals, included in the 3.2 release (due 30 Sep) will include an overhaul of the current catalog landing page.  The existing home page provides a dashboard-like view of the number of services and datasets current contained within IOOS, but is likely too technical for a casual user.  This page will become the ‘IOOS Catalog Dashboard’ and be replaced with an IOOS Catalog landing page containing thumbnails that link the users to a number of different entry points into the IOOS.  These links will include:
-* ‘IOOS by the Numbers’ - an overview of IOOS statistics (# of web hits, # of SOS hits, # of data downloads) that highlights the significant capabilities of IOOS and it’s importance to the metocean data community.  The ‘IOOS by the Numbers’ concept will be simple to start, but will continue to evolve with subsequent catalog releases.
-* The IOOS Catalog Dashboard - a reworking of the current homepage
-* The IOOS Catalog Map - a direct link to the Catalog map, which will be rebranded as the IOOS Asset Map
-* ‘Featured Maps’ - rotating display of map-based websites developed by IOOS RA’s and federal partners.  The ‘Featured Maps’ option will link to a page containing thumbnails of all featured maps.  Several (Glider Asset Map) will always be included, while others may be rotated. 
-* A link providing instructions for downloading data (a longer term goal is to allow data download directly from the site)
-* A news feed connecting to IOOS related Twitter, Facebook, and Blog accounts
+Short term goals, included in the v3.2 on 30 Sep 2014 included a completed overhaul of the current catalog landing page at catalog.ioos.gov.  The previous home page provided a dashboard-like view of the number of services and datasets contained within IOOS, but it was too technical for a casual user.  The previous landing became the ‘IOOS Catalog Inventory' and was replaced with an IOOS Catalog landing page containing thumbnails that link users to a number of different entry points into IOOS.  These links include:
+* ‘IOOS by the Numbers’ - an overview of IOOS statistics that highlights the significant capabilities of IOOS and it’s importance to the metocean data community.  The ‘IOOS by the Numbers’ concept is simple to start, but will continue to evolve with subsequent catalog releases.
+* The IOOS Catalog Inventory - a reworking of the current homepage
+* The IOOS Catalog Map - a direct link to the Catalog map with a running count of the number of datasets and services.
+* Gliders: a glider specific page containing info about the number of Glider Days per year and links to several Glider resources.
+* ‘Featured Maps’ - paged direct links to and descriptions of map-based websites developed by IOOS RA’s and federal partners.  Contains a thumbnail of each featured map.
+* Download Help: A link providing instructions for downloading data (a longer term goal is to allow data download directly from the site) including instructions for accessing DAP, WMS, SOS, & WCS
+* A social media feed connecting to IOOS related Twitter feeds (IOOS + RAs + Federal Partners) and providing links to follow on Twitter and Like on FB.
+* A news feed
+
 The idea behind the newly designed homepage is to make IOOS accessible to a variety of users from Program Office managers that need to present IOOS DMAC to technical users that need to discover data.
 
-Other short term goals include ensure that both federal partners and regional associations are equally represented on the various Catalog pages and full integration of glider data.
+Other fixes included ensuring that both federal partners and regional associations are equally represented on the various Catalog pages
 
 # V3.X Medium Term Goals
 
