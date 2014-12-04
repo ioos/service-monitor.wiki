@@ -31,9 +31,10 @@ Other fixes included ensuring that both federal partners and regional associatio
 
 
 
-# V3.2.2 SOS Harvesting Improvements
+# V3.2.2 SOS Harvesting Improvements & Data Stats Updates
 * Make more reliable connections to AOOS, CeNCOOS, NDBC, and CO-OPS
 * Add more details about harvest success rate to Catalog services pages
+* 2013 Glider Days info
 
 
 # V3.X Medium Term Goals
