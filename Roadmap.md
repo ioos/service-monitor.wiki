@@ -27,7 +27,7 @@ The idea behind the newly designed homepage is to make IOOS accessible to a vari
 
 Other fixes included ensuring that both federal partners and regional associations are equally represented on the various Catalog pages
 
-# 3.2.1 Re-branding Fixes
+# V3.2.1 Re-branding Fixes
 
 
 
