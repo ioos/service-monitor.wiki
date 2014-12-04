@@ -27,7 +27,8 @@ The idea behind the newly designed homepage is to make IOOS accessible to a vari
 
 Other fixes included ensuring that both federal partners and regional associations are equally represented on the various Catalog pages
 
-# V3.3
+# V3.3 SOS Harvesting Improvements
+* Make more reliable connections to AOOS, CeNCOOS, NDBC, and CO-OPS
 
 
 # V3.X Medium Term Goals
