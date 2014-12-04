@@ -27,6 +27,9 @@ The idea behind the newly designed homepage is to make IOOS accessible to a vari
 
 Other fixes included ensuring that both federal partners and regional associations are equally represented on the various Catalog pages
 
+# V3.3
+
+
 # V3.X Medium Term Goals
 
 Of great importance after addressing the short term goals is replacement of the previous catalog on the IOOS web site (http://www.ioos.noaa.gov/catalog/welcome.html) with an accurate and automatically updated depiction of IOOS-related datasets and services and a clear entry-point into the main catalog.ioos.us site.
