@@ -31,25 +31,35 @@ Other fixes included ensuring that both federal partners and regional associatio
 
 
 
-# V3.2.2 SOS Harvesting Improvements & Data Stats Updates
+# V3.2.2 [Harvesting Improvements, Data Stats Updates, Small UI updates] (https://github.com/ioos/catalog/milestones/Version%203.2.2)
+The main motivation for this version is to improve the reporting of harvesting results and to update the reliability of various SOS service harvests.  Several small UI changes have also been induced.
 * Make more reliable connections to AOOS, CeNCOOS, NDBC, and CO-OPS
 * Add more details about harvest success rate to Catalog services pages
-* 2013 Glider Days info
+* Short-term Glider fixes: add 2013 Glider Days info, remove Glider_DAC_2 from map categories
+* Update IOOS by the numbers static content
+* Small UI improvements
 
+# V3.3 [GliderDAC Integration] (https://github.com/ioos/catalog/milestones/Version%203.3%20Glider%20DAC%20Integration)
+Version 3.3 will focus on tighter integration between GliderDAC and the IOOS Catalog
 
-# V3.X Medium Term Goals
+# V3.4 [Catalog Map Improvements] (https://github.com/ioos/catalog/milestones/Version%203.5:%20Catalog%20Map%20Improvements)
+Version 3.4 will include many medium-term goals for improving the user's catalog map experience, including adding the ability to filter data layers listed in the TOC, improving the display of data assets on the map, and improving access to dataset metadata.
+
+# V3.5 [Non-Map UI Improvements] (https://github.com/ioos/catalog/milestones/Version%203.4%20Non-Map%20UI%20Improvements)
+Version 3.5 will focus on the non-map related pages of catalog.ioos.us.  These improvements will include updating IOOS by the Numbers to a dynamic display, clarifying the presentation of dataset types on the Catalog Inventory page, improving presentation of dataset and service metadata, and improving site navigation and workflows.
+
+# Other Medium Term Goals
 
 Of great importance after addressing the short term goals is replacement of the previous catalog on the IOOS web site (http://www.ioos.noaa.gov/catalog/welcome.html) with an accurate and automatically updated depiction of IOOS-related datasets and services and a clear entry-point into the main catalog.ioos.us site.
 
-Other medium term goals included in the 3.x release focus on enhancing the usability of the IOOS Catalog Dashboard (current Catalog homepage) and the IOOS Catalog Map.  The largest enhancement will include visualization of data either directly in the Catalog Map or in an associated map developed specifically for data visualization.  The amount of data made available for visualization in the 3.x release will be limited and further developed in the 4.0 release.  
+Other medium term goals include visualization of data either directly in the Catalog Map or in an associated map developed specifically for data visualization.  The amount of data made available for visualization will be limited at first and further developed in subsequent releases.
 
-Additional enhancements will include improved search and data filtering, additional system monitoring (e.g. alert emails when platforms are added or removed, or when services are detected to be down for an extended (time TBD) duration), improved display of dataset metadata, and workflow improvements for using the Catalog map (e.g. data query, grouping of points, visualization of global footprints, z-order of datasets). 
+Additional enhancements could include improved search and data filtering and additional system monitoring (e.g. alert emails when platforms are added or removed, or when services are detected to be down for an extended period, 
 
 # V4.x: Long Term Goals
-Long-term goals, included in the 4.0 release, include a fully conceptualized version of ‘IOOS by the Numbers’ updated automatically where possible, an API providing access to catalog data, and the addition of more robust data visualization.  
-
 A number of additional long-term goals have also been set for FY15.  The issues tackled in FY15 may include the following items, which will be further prioritized as Catalog development in FY14 progresses:
 
+* API providing access to catalog data
 * Data discovery via the catalog including integration with the OGCSearch tool, faceted search based on IOOS controlled vocabularies, free text search with a google like interface and based on elastic search or some other back end indexing scheme.  
 * Operational implementation of the compliance checker and provision of automated feedback back to data providers.  
 * Inclusion of biological data types 
