@@ -39,14 +39,14 @@ The main motivation for this version is to improve the reporting of harvesting r
 * Update IOOS by the numbers static content
 * Small UI improvements
 
-# V3.3 [GliderDAC Integration] (https://github.com/ioos/catalog/milestones/Version%203.3%20Glider%20DAC%20Integration)
+# V3.3 [Improvements to the catalog map that directly benefit glider display] (https://github.com/ioos/catalog/milestones/Version%203.3%20Improvements%20to%20the%20catalog%20map%20that%20directly%20benefit%20glider%20display
 Version 3.3 will focus on tighter integration between GliderDAC and the IOOS Catalog
 
-# V3.4 [Catalog Map Improvements] (https://github.com/ioos/catalog/milestones/Version%203.5:%20Catalog%20Map%20Improvements)
-Version 3.4 will include many medium-term goals for improving the user's catalog map experience, including adding the ability to filter data layers listed in the TOC, improving the display of data assets on the map, and improving access to dataset metadata.
+# V3.4 [Non-Map UI Improvements] (https://github.com/ioos/catalog/milestones/Version%203.4%20Non-Map%20UI%20Improvements)
+Version 3.4 will focus on the non-map related pages of catalog.ioos.us.  These improvements will include updating IOOS by the Numbers to a dynamic display, clarifying the presentation of dataset types on the Catalog Inventory page, improving presentation of dataset and service metadata, and improving site navigation and workflows.
 
-# V3.5 [Non-Map UI Improvements] (https://github.com/ioos/catalog/milestones/Version%203.4%20Non-Map%20UI%20Improvements)
-Version 3.5 will focus on the non-map related pages of catalog.ioos.us.  These improvements will include updating IOOS by the Numbers to a dynamic display, clarifying the presentation of dataset types on the Catalog Inventory page, improving presentation of dataset and service metadata, and improving site navigation and workflows.
+# V3.5 [Catalog Map Improvements] (https://github.com/ioos/catalog/milestones/Version%203.5:%20Catalog%20Map%20Improvements)
+Version 3.5 will include many medium-term goals for improving the user's catalog map experience, including adding the ability to filter data layers listed in the TOC, improving the display of data assets on the map, and improving access to dataset metadata.
 
 # Other Medium Term Goals
 
@@ -54,9 +54,11 @@ Of great importance after addressing the short term goals is replacement of the 
 
 Other medium term goals include visualization of data either directly in the Catalog Map or in an associated map developed specifically for data visualization.  The amount of data made available for visualization will be limited at first and further developed in subsequent releases.
 
-Additional enhancements could include improved search and data filtering and additional system monitoring (e.g. alert emails when platforms are added or removed, or when services are detected to be down for an extended period, 
+Additional enhancements could include improved search and data filtering and additional system monitoring (e.g. alert emails when platforms are added or removed, or when services are detected to be down for an extended period.
 
-# V4.x: Long Term Goals
+Finally, the new sensor map should be, which provides an alternative view of federal observing systems should be integrated with the Catalog.
+
+# V4.0: Long Term Goals
 A number of additional long-term goals have also been set for FY15.  The issues tackled in FY15 may include the following items, which will be further prioritized as Catalog development in FY14 progresses:
 
 * API providing access to catalog data
