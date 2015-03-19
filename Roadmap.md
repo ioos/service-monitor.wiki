@@ -30,7 +30,6 @@ Other fixes included ensuring that both federal partners and regional associatio
 # V3.2.1 Re-branding Fixes
 
 
-
 # V3.2.2 [Harvesting Improvements, Data Stats Updates, Small UI updates] (https://github.com/ioos/catalog/milestones/Version%203.2.2)
 The main motivation for this version is to improve the reporting of harvesting results and to update the reliability of various SOS service harvests.  Several small UI changes have also been induced.
 * Make more reliable connections to AOOS, CeNCOOS, NDBC, and CO-OPS
@@ -39,7 +38,7 @@ The main motivation for this version is to improve the reporting of harvesting r
 * Update IOOS by the numbers static content
 * Small UI improvements
 
-# V3.3 [Improvements to the catalog map that directly benefit glider display] (https://github.com/ioos/catalog/milestones/Version%203.3%20Improvements%20to%20the%20catalog%20map%20that%20directly%20benefit%20glider%20display
+# V3.3 [Improvements to the catalog map that directly benefit glider display] (https://github.com/ioos/catalog/milestones/Version%203.3%20Improvements%20to%20the%20catalog%20map%20that%20directly%20benefit%20glider%20display)
 Version 3.3 will focus on tighter integration between GliderDAC and the IOOS Catalog
 
 # V3.4 [Non-Map UI Improvements] (https://github.com/ioos/catalog/milestones/Version%203.4%20Non-Map%20UI%20Improvements)
