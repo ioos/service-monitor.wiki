@@ -4,6 +4,7 @@
 
 #### JSON
 
+
 URL: http://catalog.ioos.us/api/metrics
 
 This endpoint returns a JSON response containing all of the database metric
@@ -345,7 +346,7 @@ curl -i -XGET http://catalog.ioos.us/api/metrics?start=0&stop=10
 
 #### CSV
 
-URL: http://catalog.ioos.us/csv/metrics/services\_by\_type
+URL: [http://catalog.ioos.us/csv/metrics/services_by_type](http://catalog.ioos.us/csv/metrics/services_by_type)
 
 This endpoint returns a CSV containing the first 100 records of the service metrics. The following are the columns:
  - date (ISO-8601 Datetime string)
@@ -378,4 +379,74 @@ date,service_type,active_count,inactive_count,count
 2015-03-26T09:10:05.682000,SOS,1344,1972,3316
 2015-03-26T09:10:05.682000,WCS,105,1918,2023
 2015-03-26T09:10:05.682000,WMS,785,397,1182
+```
+
+
+URL: [http://catalog.ioos.us/csv/metrics/datasets_by_ra](http://catalog.ioos.us/csv/metrics/datasets_by_ra)
+
+This endpoint returns a CSV containing the first 100 records of the service metrics. The following are the columns:
+ - date (ISO-8601 Datetime string)
+ - service\_type
+ - active\_count
+ - inactive\_count
+ - count
+
+Parameters: 
+  - start: the starting offset from the start of the records
+  - stop: the ending offset from the start of the records
+
+```
+# Fetch
+curl -i -XGET http://catalog.ioos.us/csv/metrics/datasets_by_ra\?start\=100\&stop\=102
+
+HTTP/1.1 200 OK
+Server: nginx/1.0.15
+Date: Fri, 15 May 2015 14:41:18 GMT
+Content-Type: text/csv
+Connection: keep-alive
+Content-Length: 423
+
+date,provider,active_services,inactive_services,total_services
+2015-03-27T07:13:41.480000,HFradar_DAC,26,0,26
+2015-03-27T07:13:41.480000,SECOORA,95,137,232
+2015-03-27T07:13:41.480000,CDIP,30,666,696
+2015-03-27T07:13:41.480000,GCOOS,37,769,806
+2015-03-27T07:13:41.480000,NERACOOS,727,4,731
+2015-03-27T07:13:41.480000,Glider_DAC,45,155,200
+2015-03-27T07:13:41.480000,PacIOOS,135,83,218
+2015-03-27T07:13:41.480000,CARICOOS,1,1166,1167
+2015-03-27T07:13:41.480000,Glider_DAC_2,4,0,4
+2015-03-27T07:13:41.480000,Other,0,669,669
+2015-03-27T07:13:41.480000,AOOS,93,1788,1881
+2015-03-27T07:13:41.480000,GLOS,25,14,39
+2015-03-27T07:13:41.480000,MODELING_TESTBED,118,0,118
+2015-03-27T07:13:41.480000,NAVY,18,3,21
+2015-03-27T07:13:41.480000,SCCOOS,46,0,46
+2015-03-27T07:13:41.480000,NOAA-CO-OPS,982,64,1046
+2015-03-27T07:13:41.480000,MARACOOS,296,182,478
+2015-03-27T07:13:41.480000,NANOOS,50,15,65
+2015-03-27T07:13:41.480000,CeNCOOS,2733,2138,4871
+2015-03-27T07:13:41.480000,USGS-CMGP,2,4,6
+2015-03-27T07:13:41.480000,NOAA-NDBC,842,76,918
+2015-03-26T09:10:08.522000,HFradar_DAC,26,0,26
+2015-03-26T09:10:08.522000,SECOORA,95,137,232
+2015-03-26T09:10:08.522000,CDIP,30,666,696
+2015-03-26T09:10:08.522000,GCOOS,37,769,806
+2015-03-26T09:10:08.522000,NERACOOS,721,4,725
+2015-03-26T09:10:08.522000,Glider_DAC,45,155,200
+2015-03-26T09:10:08.522000,PacIOOS,135,83,218
+2015-03-26T09:10:08.522000,CARICOOS,1,1166,1167
+2015-03-26T09:10:08.522000,Glider_DAC_2,4,0,4
+2015-03-26T09:10:08.522000,Other,0,669,669
+2015-03-26T09:10:08.522000,AOOS,93,1788,1881
+2015-03-26T09:10:08.522000,GLOS,25,14,39
+2015-03-26T09:10:08.522000,MODELING_TESTBED,118,0,118
+2015-03-26T09:10:08.522000,NAVY,18,3,21
+2015-03-26T09:10:08.522000,SCCOOS,46,0,46
+2015-03-26T09:10:08.522000,NOAA-CO-OPS,982,64,1046
+2015-03-26T09:10:08.522000,MARACOOS,296,182,478
+2015-03-26T09:10:08.522000,NANOOS,50,15,65
+2015-03-26T09:10:08.522000,CeNCOOS,2733,2138,4871
+2015-03-26T09:10:08.522000,USGS-CMGP,2,4,6
+2015-03-26T09:10:08.522000,NOAA-NDBC,842,76,918
 ```
